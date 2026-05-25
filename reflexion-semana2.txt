@@ -1,0 +1,9 @@
+Pregunta 9
+respuesta: Dominar la terminal es crucial para un desarrollador ya que  maximiza la velocidad, 
+precisión y automatización en el flujo de trabajo. A diferencia de las interfaces gráficas, 
+permite ejecutar tareas repetitivas mediante comandos rápidos, gestionar proyectos complejos de forma remota y
+aprovechar herramientas integradas que escalan con el crecimiento del software.
+Velocidad y eficiencia
+Control total sobre el proyecto
+Aprender a dominar estos comandos red la fricción entre escribir código y 
+administrar tu entorno de desarrollo, haciéndote un programador mucho más resolutivo y eficiente.
